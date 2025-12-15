@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "deepu"
+    },
+    {
+      "id": "2",
+      "name": "chinnu"
+    },
+    {
+      "id": "3",
+      "name": "minnu"
+    },
+    {
+      "id": "4",
+      "name": "dhanu"
+    },
+    {
+      "id": "5",
+      "name": "poshi"
+    },
+    {
+      "id": "6",
+      "name": "nivas"
+    }
+  ]
+}
